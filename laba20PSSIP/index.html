@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иерархия DOM - Гродненский колледж бизнеса и права</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Иерархическая структура DOM</h1>
+        <p class="subtitle">Лабораторная работа №20</p>
+    </header>
+
+    <main>
+        <section id="content">
+            <h2>Основной контент</h2>
+            <p id="main-paragraph">Это первоначальный текст параграфа. DOM позволяет нам изменять его динамически.</p>
+            
+            <div class="container">
+                <ul id="list">
+                    <li>Элемент списка 1</li>
+                    <li>Элемент списка 2</li>
+                    <li class="special">Специальный элемент</li>
+                </ul>
+                
+                <div id="nested-structure">
+                    <h3>Вложенная структура</h3>
+                    <div class="inner-div">
+                        <span>Внутренний элемент 1</span>
+                        <span>Внутренний элемент 2</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="controls">
+            <h2>Управление элементами</h2>
+            <div class="button-group">
+                <button id="addItem">Добавить элемент списка</button>
+                <button id="changeText">Изменить текст параграфа</button>
+                <button id="removeLast">Удалить последний элемент</button>
+                <button id="traverseDOM">Обойти DOM</button>
+                <button id="showStructure">Показать структуру</button>
+            </div>
+        </section>
+
+        <section id="output">
+            <h2>Информация о DOM</h2>
+            <div id="dom-info"></div>
+            <div id="structure-view"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© KA MA S</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
